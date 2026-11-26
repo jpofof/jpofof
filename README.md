@@ -1,16 +1,21 @@
-## Hi there 👋
+# João Pedro de Oliveira Ferreira
 
-<!--
-**jpofof/jpofof** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de Desenvolvimento de Software Multiplataforma na Fatec Votorantim, em Sorocaba (SP). Desenvolvo sites e aplicações web para clientes reais e busco um estágio em desenvolvimento full stack, de preferência remoto.
 
-Here are some ideas to get you started:
+## Tecnologias
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+JavaScript, TypeScript, Java, React, Next.js, Tailwind CSS, HTML5, CSS3, SQL, Git e GitHub.
+
+## Projetos em destaque
+
+**[StreamHub](https://github.com/jpofof/stream)**: plataforma de streaming em console, trabalho final de POO em Java (Fatec).
+
+**[MedpicsReact](https://github.com/jpofof/MedpicsReact)**: Sistema de Gestão de Clínica em React, Vite e TypeScript (Projeto Integrador, Fatec).
+
+**[site-joias](https://github.com/jpofof/site-joias)**: vitrine online de joias e acessórios, com React e TypeScript.
+
+**[Calculadora](https://github.com/jpofof/Calculadora)**: exercícios de funções em JavaScript.
+
+## Contato
+
+[LinkedIn](https://www.linkedin.com/in/jpoferreir) | jpoferreir@gmail.com
