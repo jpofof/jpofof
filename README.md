@@ -12,8 +12,6 @@ JavaScript, TypeScript, Java, React, Next.js, Tailwind CSS, HTML5, CSS3, SQL, Gi
 
 **[MedPics](https://github.com/jpofof/medpics-apresentacao)**: Sistema de Gestão de Clínica em React, TypeScript e Tailwind (Projeto Integrador, Fatec).
 
-**[site-joias](https://github.com/jpofof/site-joias)**: vitrine online de joias e acessórios, com React e TypeScript.
-
 **[Calculadora](https://github.com/jpofof/Calculadora)**: exercícios de funções em JavaScript.
 
 **[biblioteca](https://github.com/jpofof/biblioteca)**: projeto de biblioteca em TypeScript.
