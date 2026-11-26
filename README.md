@@ -16,6 +16,10 @@ JavaScript, TypeScript, Java, React, Next.js, Tailwind CSS, HTML5, CSS3, SQL, Gi
 
 **[Calculadora](https://github.com/jpofof/Calculadora)**: exercícios de funções em JavaScript.
 
+**[biblioteca](https://github.com/jpofof/biblioteca)**: projeto de biblioteca em TypeScript.
+
+**[front-end-basico](https://github.com/jpofof/front-end-basico)**: exercícios e mini projetos de HTML, CSS e JavaScript.
+
 ## Contato
 
 [LinkedIn](https://www.linkedin.com/in/jpoferreir) | jpoferreir@gmail.com
