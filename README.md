@@ -10,7 +10,7 @@ JavaScript, TypeScript, Java, React, Next.js, Tailwind CSS, HTML5, CSS3, SQL, Gi
 
 **[StreamHub](https://github.com/jpofof/stream)**: plataforma de streaming em console, trabalho final de POO em Java (Fatec).
 
-**[MedpicsReact](https://github.com/jpofof/MedpicsReact)**: Sistema de Gestão de Clínica em React, Vite e TypeScript (Projeto Integrador, Fatec).
+**[Medpics](https://github.com/jpofof/Medpics)**: Sistema de Gestão de Clínica Médica, projeto integrador em equipe (Fatec).
 
 **[site-joias](https://github.com/jpofof/site-joias)**: vitrine online de joias e acessórios, com React e TypeScript.
 
